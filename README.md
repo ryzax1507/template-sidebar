@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <table>
   <tr>
     <td>
@@ -71,3 +72,6 @@ After Gulp has been installed, follow the steps below to contribute.
 	Do you need a template with more features and functionalities? Get more with our collection of the premium template with more plugins, eye catching animations, UI components, and sample pages all fitting together with a high-quality design.
 Visit
   <a href="https://www.bootstrapdash.com" target="_blank">https://www.bootstrapdash.com</a> for more admin templates.
+=======
+# sidebar-template
+>>>>>>> 5ba0d872719d1a84f023c0b7f79d435e379cbb61
